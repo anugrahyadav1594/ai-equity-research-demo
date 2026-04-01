@@ -1,0 +1,3 @@
+cat > .env << 'EOF'
+OPENAI_API_KEY=sk-paste-your-actual-key-here
+EOF
